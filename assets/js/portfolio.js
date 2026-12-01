@@ -95,11 +95,20 @@ const itemsData = [
             , img: 'assets/images/sitcamp1.jpg', gallery: ['assets/images/sitcamp1.jpg','assets/images/sitcamp3.jpg','assets/images/sitcamp4.jpg','assets/images/SITCAMP11.jpg']
             , video: 'https://youtu.be/2Uhh3Pc_fWk',doc:'https://www.sit.kmutt.ac.th/sitcamp2026/' },
 
+            { cat: 'camp', title: 'UX/UI 101 Vibe with Al ', rank: 'Openhouse', date: '16 พฤศจิกายน 2569', location: 'มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (KMUTT)'
+            , by: 'SIT Openhouse 2026'
+            , desc: 'สิ่งที่ผมได้เรียนรู้: กระผมได้ลงเวิร์กชอปทักษะ UX/UI 101 Vibe with AI: ถอดรหัส UX/UI ปรับ Vibe ให้โดนใจ สปีดงานไวด้วย AI ของพี่ปอยพูดเรื่อง UX/UI และได้ลองออกแบบเว็บไซต์ตัวเองโดยใช้ Figma make เป็นเครื่องมือ AI ในการสร้างจากการ Prompt ซึ่งผมก็ได้นำความรู้มาประยุกต์ใช้กับ Website Portfolio ของตัวเอง'
+            , img: 'assets/images/uxuisit.jpg', gallery: ['assets/images/uxuisit.jpg','assets/images/sitfigmamake.jpg']},
+
+            { cat: 'camp', title: 'TCAS70 Portfolio Secret ', rank: 'Openhouse', date: '16 พฤศจิกายน 2569', location: 'มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (KMUTT)'
+            , by: 'SIT Openhouse 2026'
+            , desc: 'สิ่งที่ทำในกิจกรรมนี้: กระผมได้ไปฟังแนะแนวการศึกษา TCAS70 Portfolio Secret เจาะลึกหลักสูตรและแนวทางการคัดเลือกแฟ้มสะสมผลงาน ได้ฟังดร.โอฬาร โรจนพรพันธุ์พูดเรื่องแนวทางเข้าเรียน IT และคำพูดที่แม้ว่าเกณฑ์ไม่รายวิชาไม่ถึงก็สามารถยื่นได้ขอแค่ลองดูก่อนซึ่งเกิดแรงจูงใจต่อตัวผมเป็นอย่างมาก ผมเลยคิดว่าหากไม่ลองโอกาสจะเท่ากับ 0 แต่อย่างน้อยเราได้ลองทำก็มีโอกาสสำเร็จมากกว่าตัวเองที่ไม่ยื่น'
+            , img: 'assets/images/tcas70sit.jpg', gallery: ['assets/images/tcas70sit.jpg','assets/images/sitteam.jpg']},
+
             { cat: 'camp', title: 'Nano Camp 2026', rank: 'ค่าย', date: '13 พฤษภาคม 2569', location: 'จุฬาลงกรณ์มหาวิทยาลัย'
             , by: 'International School of Engineering Chulalongkorn University'
             , desc: 'เข้าร่วม NANOCAMP 3 International School of Engineering , Chulalongkorn University'
             , img: 'assets/images/nanocamp1.jpg', gallery: ['assets/images/nanocamp1.jpg', 'assets/images/nanocampcertificate.jpg']},
-
 
             { cat: 'camp', title: 'อนาคตอุตสาหกรรมไฟฟ้าไทย ความสมดุลสู่ความยั่งยืน', rank: 'ค่าย', date: '29 ตุลาคม 2569', location: 'ณ ศูนย์พัฒนาสิ่งประดิษฐ์เพื่ออนาคตและความยั่งยืน วช.', by: 'สำนักงานการวิจัยแห่งชาติ (วช.)'
             , desc: 'สำนักงานการวิจัยแห่งชาติร่วมกับการไฟฟ้าฝ่ายผลิตได้จัดกิจกรรมอบรมเกี่ยวกับอุตสาหกรรมการไฟฟ้าในไทยให้กับเยาวชน สิ่งที่ผมได้รับ คือ ความรู้เบื้องต้นด้านอุตสาหกรรมการไฟฟ้าในประเทศไทย เช่น หน่วยงานที่จำหน่ายไฟฟ้า และประเภทของเครื่องผลิตไฟฟ้า'
